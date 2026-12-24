@@ -7,7 +7,7 @@
 
 var state={category:"All",query:""};
 var grid=document.getElementById("articleGrid"),filtersEl=document.getElementById("filters"),resultLine=document.getElementById("resultLine"),emptyState=document.getElementById("emptyState"),searchInput=document.getElementById("searchInput");
-function esc(s){return s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/"/g,"&quot;");}
+function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;");}
 function cardHTML(a){return '<button type="button" class="card" data-open-article="'+a.id+'" aria-label="Read: '+esc(a.title)+'"><span class="card-art" aria-hidden="true"><img src="assets/img/env-logo.svg" alt="" width="1062" height="456" loading="lazy" /></span><span class="card-top"><span class="cat-label">'+esc(a.category)+'</span><span class="read-time">'+a.read+'</span></span><h3>'+esc(a.title)+'</h3><p>'+esc(a.excerpt)+'</p><span class="card-foot"><span class="date">'+a.date+'</span><span class="read">Read article →</span></span></button>';}
 function renderFilters(){var names=["All"].concat(CATEGORIES.map(function(c){return c.name;}));filtersEl.innerHTML=names.map(function(n){return '<button type="button" class="filter-btn" data-category="'+esc(n)+'" aria-pressed="'+(state.category===n)+'">'+esc(n)+'</button>';}).join("");}
 function filtered(){var q=state.query.trim().toLowerCase();return ARTICLES.filter(function(a){if(state.category!=="All"&&a.category!==state.category)return false;if(!q)return true;var hay=(a.title+" "+a.excerpt+" "+a.category+" "+a.tags).toLowerCase();return q.split(/\s+/).every(function(w){return hay.indexOf(w)!==-1;});});}
@@ -53,7 +53,7 @@ document.addEventListener("keydown",function(e){if(e.key==="Escape"&&reader.clas
 function updateProgress(){if(!reader.classList.contains("open")){progress.style.width="0";return;}var max=document.documentElement.scrollHeight-window.innerHeight;progress.style.width=(max>0?Math.min(100,(window.scrollY/max)*100):0)+"%";}
 window.addEventListener("scroll",updateProgress,{passive:true});
 function tutorialHTML(t){var id=(YOUTUBE_TUTORIALS[t.slug]||"").trim();
-var thumb='<div class="tutorial-thumb"><iframe src="https://www.youtube-nocookie.com/embed/'+encodeURIComponent(id)+'?rel=0" title="'+esc(t.title)+' on YouTube" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>';
+var thumb=id?'<div class="tutorial-thumb"><iframe src="https://www.youtube-nocookie.com/embed/'+encodeURIComponent(id)+'?rel=0" title="'+esc(t.title)+' on YouTube" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>':'';
 return '<article class="tutorial-card" data-slug="'+t.slug+'">'+thumb+'<div class="tutorial-body"><p class="cat-label">'+esc(t.category)+'</p><h3>'+esc(t.title)+'</h3><p>'+esc(t.blurb)+'</p><div class="tutorial-foot"><span class="state">'+"Watch on YouTube"+'</span><a href="'+t.href+'" target="_blank" rel="noopener">Open →</a></div></div></article>';}
 document.getElementById("tutorialGrid").innerHTML=TUTORIALS.map(tutorialHTML).join("");
 var showcase=document.getElementById("showcase");
