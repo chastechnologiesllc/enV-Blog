@@ -10,7 +10,8 @@
        assets/css/styles.css   all styles
        assets/js/data.js       categories, guides, tutorials, showcase
        assets/js/main.js       all behaviour
-       assets/img/             enV logo + favicon mark
+       assets/img/             enV logo, favicon mark, og-cover (1200x630)
+       assets/manifest.webmanifest
 
      All local paths are relative, so the site works at the GitHub
      Pages project URL and at the custom domain alike. -->
@@ -18,68 +19,475 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<meta name="color-scheme" content="light" />
-<meta name="theme-color" content="#087F70" />
-<meta name="robots" content="index, follow" />
+<title>enV Blog — Free Online Tools & Guides: Developer, Design, Animation</title>
+<meta name="description" content="Practical guides to free online tools in enV — developer tools, design tools, JSON tools, file converter, calculators, and Scene Studio animation maker tutorials." />
+<meta name="keywords" content="online tools, free online tools, developer tools, design tools, JSON tools, file converter, calculators, Scene Studio, animation maker, enV, envtools.store" />
 <meta name="author" content="enV" />
-<meta name="description" content="The enV Blog — practical guides and tool tutorials for developer, design, business, finance, audio, video, files, AI, productivity, and everyday tools in enV, plus Scene Studio animation showcases from enV and enV Film." />
+<meta name="publisher" content="chAs Technologies LLC" />
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+<meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
 <link rel="canonical" href="https://blog.envtools.store/" />
-<meta property="og:url" content="https://blog.envtools.store/" />
+<link rel="alternate" hreflang="en" href="https://blog.envtools.store/" />
+<link rel="alternate" hreflang="x-default" href="https://blog.envtools.store/" />
+<meta name="theme-color" content="#087F70" />
+<meta name="color-scheme" content="light" />
+<meta name="referrer" content="strict-origin-when-cross-origin" />
+<meta name="format-detection" content="telephone=no" />
+<meta name="application-name" content="enV Blog" />
+<meta name="apple-mobile-web-app-title" content="enV Blog" />
+<meta name="msapplication-TileColor" content="#087F70" />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="enV Blog" />
+<meta property="og:locale" content="en_US" />
 <meta property="og:title" content="enV Blog — Every tool you need. One workspace." />
-<meta property="og:description" content="Practical guides and tool tutorials for enV — developer, design, business, finance, audio, video, files, AI, productivity, and everyday tools, plus Scene Studio animation showcases." />
-<meta property="og:image" content="https://blog.envtools.store/assets/img/env-logo.svg" />
-<meta property="og:image:alt" content="enV" />
+<meta property="og:description" content="All the tools and workspaces in one place. Guides and tutorials for developer, design, business, finance, audio, video, files, AI, and everyday online tools — plus Scene Studio animation showcases from enV and enV Film." />
+<meta property="og:url" content="https://blog.envtools.store/" />
+<meta property="og:image" content="https://blog.envtools.store/assets/img/og-cover.png" />
+<meta property="og:image:secure_url" content="https://blog.envtools.store/assets/img/og-cover.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="enV Blog — Every tool you need. One workspace. All the tools and workspaces in one place." />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:site" content="@env_animation" />
+<meta name="twitter:creator" content="@env_animation" />
+<meta name="twitter:domain" content="blog.envtools.store" />
+<meta name="twitter:url" content="https://blog.envtools.store/" />
 <meta name="twitter:title" content="enV Blog — Every tool you need. One workspace." />
-<meta name="twitter:description" content="Practical guides and tool tutorials for enV, plus Scene Studio animation showcases from enV and enV Film." />
-<meta name="twitter:image" content="https://blog.envtools.store/assets/img/env-logo.svg" />
+<meta name="twitter:description" content="All the tools and workspaces in one place. Guides and tutorials for developer, design, business, finance, audio, video, files, AI, and everyday online tools — plus Scene Studio animation showcases from enV and enV Film." />
+<meta name="twitter:image" content="https://blog.envtools.store/assets/img/og-cover.png" />
+<meta name="twitter:image:alt" content="enV Blog — Every tool you need. One workspace. All the tools and workspaces in one place." />
 <link rel="icon" type="image/png" href="assets/img/env-mark.svg" />
+<link rel="shortcut icon" type="image/png" href="assets/img/env-mark.svg" />
 <link rel="apple-touch-icon" href="assets/img/env-mark.svg" />
-<title>enV Blog — Every tool you need. One workspace.</title>
+<link rel="manifest" href="assets/manifest.webmanifest" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="dns-prefetch" href="https://envtools.store" />
+<link rel="dns-prefetch" href="https://www.instagram.com" />
+<link rel="dns-prefetch" href="https://www.youtube-nocookie.com" />
+<link rel="preload" href="assets/css/styles.css" as="style" />
+<link rel="preload" href="assets/img/env-logo.svg" as="image" fetchpriority="high" />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/css/styles.css" />
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Blog",
-  "name": "enV Blog",
-  "url": "https://blog.envtools.store/",
-  "description": "Practical guides and tool tutorials for enV, plus Scene Studio animation showcases from enV and enV Film.",
-  "image": "https://blog.envtools.store/assets/img/env-logo.svg",
-  "publisher": {
-    "@type": "Organization",
-    "name": "enV",
-    "url": "https://envtools.store/",
-    "logo": "https://blog.envtools.store/assets/img/env-logo.svg",
-    "sameAs": [
-      "https://www.youtube.com/@env_animation",
-      "https://www.youtube.com/@envfilm",
-      "https://www.instagram.com/env_animation/",
-      "https://www.instagram.com/env.film/",
-      "https://x.com/env_animation",
-      "https://x.com/envfilm"
-    ]
-  }
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://envtools.store/#organization",
+      "name": "enV",
+      "legalName": "chAs Technologies LLC",
+      "url": "https://envtools.store/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://blog.envtools.store/assets/img/env-logo.svg",
+        "width": 1062,
+        "height": 456
+      },
+      "image": "https://blog.envtools.store/assets/img/og-cover.png",
+      "description": "enV is a marketplace of workspaces and online tools for technical, creative, business, and everyday work — development, design, audio, video, files, and data — on web, Android, and iOS, with many tools processing directly on-device.",
+      "sameAs": [
+        "https://www.youtube.com/@env_animation",
+        "https://www.youtube.com/@envfilm",
+        "https://www.instagram.com/env_animation/",
+        "https://www.instagram.com/env.film/",
+        "https://x.com/env_animation",
+        "https://x.com/envfilm"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://blog.envtools.store/#website",
+      "url": "https://blog.envtools.store/",
+      "name": "enV Blog",
+      "alternateName": "enV Blog & Guides",
+      "description": "Practical guides to free online tools in enV — developer tools, design tools, JSON tools, file converter, calculators, and Scene Studio animation maker tutorials.",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://envtools.store/#organization"
+      },
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://blog.envtools.store/?q={search_term_string}"
+        },
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://blog.envtools.store/#webpage",
+      "url": "https://blog.envtools.store/",
+      "name": "enV Blog — Free Online Tools & Guides: Developer, Design, Animation",
+      "description": "Practical guides to free online tools in enV — developer tools, design tools, JSON tools, file converter, calculators, and Scene Studio animation maker tutorials.",
+      "isPartOf": {
+        "@id": "https://blog.envtools.store/#website"
+      },
+      "about": {
+        "@id": "https://envtools.store/#organization"
+      },
+      "inLanguage": "en",
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://blog.envtools.store/assets/img/og-cover.png",
+        "width": 1200,
+        "height": 630
+      },
+      "breadcrumb": {
+        "@id": "https://blog.envtools.store/#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://blog.envtools.store/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "enV",
+          "item": "https://envtools.store/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "enV Blog",
+          "item": "https://blog.envtools.store/"
+        }
+      ]
+    },
+    {
+      "@type": "Blog",
+      "@id": "https://blog.envtools.store/#blog",
+      "url": "https://blog.envtools.store/",
+      "name": "enV Blog",
+      "description": "All the tools and workspaces in one place. Guides and tutorials for developer, design, business, finance, audio, video, files, AI, and everyday online tools — plus Scene Studio animation showcases from enV and enV Film.",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://envtools.store/#organization"
+      },
+      "author": {
+        "@id": "https://envtools.store/#organization"
+      },
+      "blogPost": [
+        {
+          "@type": "BlogPosting",
+          "headline": "One workspace for the small jobs that interrupt your day",
+          "description": "Converting a file, checking a calculation, formatting JSON, trimming a clip — small jobs are where the day leaks away. Keep them in one calm place instead.",
+          "articleSection": "Productivity",
+          "datePublished": "2026-12-23",
+          "author": {
+            "@id": "https://envtools.store/#organization"
+          },
+          "publisher": {
+            "@id": "https://envtools.store/#organization"
+          },
+          "image": "https://blog.envtools.store/assets/img/og-cover.png",
+          "mainEntityOfPage": "https://blog.envtools.store/#articles",
+          "url": "https://blog.envtools.store/#articles",
+          "inLanguage": "en"
+        },
+        {
+          "@type": "BlogPosting",
+          "headline": "JSON without the guesswork: format, validate, and query before you ship",
+          "description": "A wall of minified JSON hides the one broken comma that breaks everything. Here is a calm routine for reading, checking, and querying structured data.",
+          "articleSection": "Developer",
+          "datePublished": "2026-12-22",
+          "author": {
+            "@id": "https://envtools.store/#organization"
+          },
+          "publisher": {
+            "@id": "https://envtools.store/#organization"
+          },
+          "image": "https://blog.envtools.store/assets/img/og-cover.png",
+          "mainEntityOfPage": "https://blog.envtools.store/#articles",
+          "url": "https://blog.envtools.store/#articles",
+          "inLanguage": "en"
+        },
+        {
+          "@type": "BlogPosting",
+          "headline": "Scene Studio: turn a prompt or JSON into an animated scene",
+          "description": "Explainers do not need a film crew. Scene Studio builds animated scenes from a prompt or JSON — here is how to get a clear, watchable result.",
+          "articleSection": "Video & Animation",
+          "datePublished": "2026-12-21",
+          "author": {
+            "@id": "https://envtools.store/#organization"
+          },
+          "publisher": {
+            "@id": "https://envtools.store/#organization"
+          },
+          "image": "https://blog.envtools.store/assets/img/og-cover.png",
+          "mainEntityOfPage": "https://blog.envtools.store/#articles",
+          "url": "https://blog.envtools.store/#articles",
+          "inLanguage": "en"
+        },
+        {
+          "@type": "BlogPosting",
+          "headline": "Zip, encode, convert: handling files in your browser, explained plainly",
+          "description": "What actually happens when a tool runs in your browser instead of on a server — and how to choose the right approach for the file in front of you.",
+          "articleSection": "Files & Data",
+          "datePublished": "2026-12-20",
+          "author": {
+            "@id": "https://envtools.store/#organization"
+          },
+          "publisher": {
+            "@id": "https://envtools.store/#organization"
+          },
+          "image": "https://blog.envtools.store/assets/img/og-cover.png",
+          "mainEntityOfPage": "https://blog.envtools.store/#articles",
+          "url": "https://blog.envtools.store/#articles",
+          "inLanguage": "en"
+        },
+        {
+          "@type": "BlogPosting",
+          "headline": "Before you trust a calculator: units, assumptions, and sanity checks",
+          "description": "A calculator is only as good as the numbers you feed it. Three checks that catch most wrong answers before they cost you anything.",
+          "articleSection": "Finance & Calculators",
+          "datePublished": "2026-12-19",
+          "author": {
+            "@id": "https://envtools.store/#organization"
+          },
+          "publisher": {
+            "@id": "https://envtools.store/#organization"
+          },
+          "image": "https://blog.envtools.store/assets/img/og-cover.png",
+          "mainEntityOfPage": "https://blog.envtools.store/#articles",
+          "url": "https://blog.envtools.store/#articles",
+          "inLanguage": "en"
+        },
+        {
+          "@type": "BlogPosting",
+          "headline": "Markup & Style Studio: inspect HTML and CSS without opening a full IDE",
+          "description": "Sometimes you just need to see what a snippet does. A lightweight studio for formatting and previewing markup beats a heavyweight setup.",
+          "articleSection": "Design",
+          "datePublished": "2026-12-18",
+          "author": {
+            "@id": "https://envtools.store/#organization"
+          },
+          "publisher": {
+            "@id": "https://envtools.store/#organization"
+          },
+          "image": "https://blog.envtools.store/assets/img/og-cover.png",
+          "mainEntityOfPage": "https://blog.envtools.store/#articles",
+          "url": "https://blog.envtools.store/#articles",
+          "inLanguage": "en"
+        },
+        {
+          "@type": "BlogPosting",
+          "headline": "AI micro-tools: what they do, what they don't, and how to check the output",
+          "description": "Small, focused AI tools are genuinely useful — when you know their edges. A practical guide to getting value without getting misled.",
+          "articleSection": "AI Tools",
+          "datePublished": "2026-12-17",
+          "author": {
+            "@id": "https://envtools.store/#organization"
+          },
+          "publisher": {
+            "@id": "https://envtools.store/#organization"
+          },
+          "image": "https://blog.envtools.store/assets/img/og-cover.png",
+          "mainEntityOfPage": "https://blog.envtools.store/#articles",
+          "url": "https://blog.envtools.store/#articles",
+          "inLanguage": "en"
+        },
+        {
+          "@type": "BlogPosting",
+          "headline": "The five-minute admin kit: documents, numbers, and files for small teams",
+          "description": "Small teams drown in small admin. A short kit of go-to tools and habits that keeps documents, figures, and files moving.",
+          "articleSection": "Business",
+          "datePublished": "2026-12-16",
+          "author": {
+            "@id": "https://envtools.store/#organization"
+          },
+          "publisher": {
+            "@id": "https://envtools.store/#organization"
+          },
+          "image": "https://blog.envtools.store/assets/img/og-cover.png",
+          "mainEntityOfPage": "https://blog.envtools.store/#articles",
+          "url": "https://blog.envtools.store/#articles",
+          "inLanguage": "en"
+        },
+        {
+          "@type": "BlogPosting",
+          "headline": "Clean up audio in the browser: a practical checklist before you publish",
+          "description": "Listeners forgive a lot, but not muddy sound. A short checklist for preparing voice and audio that people actually finish.",
+          "articleSection": "Audio",
+          "datePublished": "2026-12-15",
+          "author": {
+            "@id": "https://envtools.store/#organization"
+          },
+          "publisher": {
+            "@id": "https://envtools.store/#organization"
+          },
+          "image": "https://blog.envtools.store/assets/img/og-cover.png",
+          "mainEntityOfPage": "https://blog.envtools.store/#articles",
+          "url": "https://blog.envtools.store/#articles",
+          "inLanguage": "en"
+        },
+        {
+          "@type": "BlogPosting",
+          "headline": "Everyday conversions and calculations, minus the ad-covered detour",
+          "description": "Grams to cups, miles to kilometres, a tip split three ways — the small maths of daily life, handled quickly and calmly.",
+          "articleSection": "Everyday Tools",
+          "datePublished": "2026-12-14",
+          "author": {
+            "@id": "https://envtools.store/#organization"
+          },
+          "publisher": {
+            "@id": "https://envtools.store/#organization"
+          },
+          "image": "https://blog.envtools.store/assets/img/og-cover.png",
+          "mainEntityOfPage": "https://blog.envtools.store/#articles",
+          "url": "https://blog.envtools.store/#articles",
+          "inLanguage": "en"
+        },
+        {
+          "@type": "BlogPosting",
+          "headline": "A privacy-first approach to everyday online tools",
+          "description": "You should not have to upload a personal document to a stranger's server to rename it. How to think about where your data goes.",
+          "articleSection": "Everyday Tools",
+          "datePublished": "2026-12-13",
+          "author": {
+            "@id": "https://envtools.store/#organization"
+          },
+          "publisher": {
+            "@id": "https://envtools.store/#organization"
+          },
+          "image": "https://blog.envtools.store/assets/img/og-cover.png",
+          "mainEntityOfPage": "https://blog.envtools.store/#articles",
+          "url": "https://blog.envtools.store/#articles",
+          "inLanguage": "en"
+        },
+        {
+          "@type": "BlogPosting",
+          "headline": "Understanding enV tokens and estimates",
+          "description": "What enV Token is, what it is not, and why estimates are shown before anything is charged. The plain-language version.",
+          "articleSection": "Business",
+          "datePublished": "2026-12-12",
+          "author": {
+            "@id": "https://envtools.store/#organization"
+          },
+          "publisher": {
+            "@id": "https://envtools.store/#organization"
+          },
+          "image": "https://blog.envtools.store/assets/img/og-cover.png",
+          "mainEntityOfPage": "https://blog.envtools.store/#articles",
+          "url": "https://blog.envtools.store/#articles",
+          "inLanguage": "en"
+        }
+      ]
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://blog.envtools.store/#guides",
+      "name": "enV Blog guides",
+      "numberOfItems": 12,
+      "itemListOrder": "https://schema.org/ItemListOrderDescending",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "One workspace for the small jobs that interrupt your day",
+          "description": "Converting a file, checking a calculation, formatting JSON, trimming a clip — small jobs are where the day leaks away. Keep them in one calm place instead.",
+          "url": "https://blog.envtools.store/#articles"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "JSON without the guesswork: format, validate, and query before you ship",
+          "description": "A wall of minified JSON hides the one broken comma that breaks everything. Here is a calm routine for reading, checking, and querying structured data.",
+          "url": "https://blog.envtools.store/#articles"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Scene Studio: turn a prompt or JSON into an animated scene",
+          "description": "Explainers do not need a film crew. Scene Studio builds animated scenes from a prompt or JSON — here is how to get a clear, watchable result.",
+          "url": "https://blog.envtools.store/#articles"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Zip, encode, convert: handling files in your browser, explained plainly",
+          "description": "What actually happens when a tool runs in your browser instead of on a server — and how to choose the right approach for the file in front of you.",
+          "url": "https://blog.envtools.store/#articles"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "Before you trust a calculator: units, assumptions, and sanity checks",
+          "description": "A calculator is only as good as the numbers you feed it. Three checks that catch most wrong answers before they cost you anything.",
+          "url": "https://blog.envtools.store/#articles"
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "name": "Markup & Style Studio: inspect HTML and CSS without opening a full IDE",
+          "description": "Sometimes you just need to see what a snippet does. A lightweight studio for formatting and previewing markup beats a heavyweight setup.",
+          "url": "https://blog.envtools.store/#articles"
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "name": "AI micro-tools: what they do, what they don't, and how to check the output",
+          "description": "Small, focused AI tools are genuinely useful — when you know their edges. A practical guide to getting value without getting misled.",
+          "url": "https://blog.envtools.store/#articles"
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "name": "The five-minute admin kit: documents, numbers, and files for small teams",
+          "description": "Small teams drown in small admin. A short kit of go-to tools and habits that keeps documents, figures, and files moving.",
+          "url": "https://blog.envtools.store/#articles"
+        },
+        {
+          "@type": "ListItem",
+          "position": 9,
+          "name": "Clean up audio in the browser: a practical checklist before you publish",
+          "description": "Listeners forgive a lot, but not muddy sound. A short checklist for preparing voice and audio that people actually finish.",
+          "url": "https://blog.envtools.store/#articles"
+        },
+        {
+          "@type": "ListItem",
+          "position": 10,
+          "name": "Everyday conversions and calculations, minus the ad-covered detour",
+          "description": "Grams to cups, miles to kilometres, a tip split three ways — the small maths of daily life, handled quickly and calmly.",
+          "url": "https://blog.envtools.store/#articles"
+        },
+        {
+          "@type": "ListItem",
+          "position": 11,
+          "name": "A privacy-first approach to everyday online tools",
+          "description": "You should not have to upload a personal document to a stranger's server to rename it. How to think about where your data goes.",
+          "url": "https://blog.envtools.store/#articles"
+        },
+        {
+          "@type": "ListItem",
+          "position": 12,
+          "name": "Understanding enV tokens and estimates",
+          "description": "What enV Token is, what it is not, and why estimates are shown before anything is charged. The plain-language version.",
+          "url": "https://blog.envtools.store/#articles"
+        }
+      ]
+    }
+  ]
 }
 </script>
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="assets/css/styles.css" />
 </head>
 <body>
+<a class="skip-link" href="#homeView">Skip to content</a>
 <div class="announce"><p>All the tools and workspaces in one place — <a href="https://envtools.store/" target="_blank" rel="noopener">explore enV <span class="arrow" aria-hidden="true">→</span></a></p></div>
 <div class="progress" id="progress" aria-hidden="true"></div>
 <header class="site" id="siteHeader"><div class="wrap">
 <div class="header-in">
-<a class="logo" href="#" id="logoHome" aria-label="enV Blog home"><img src="assets/img/env-logo.svg" alt="enV" width="1062" height="456" /><span class="blog-word">Blog</span></a>
+<a class="logo" href="#" id="logoHome" aria-label="enV Blog home"><img src="assets/img/env-logo.svg" alt="enV logo" width="1062" height="456" fetchpriority="high" decoding="async" /><span class="blog-word">Blog</span></a>
 <nav class="main" aria-label="Blog"><a href="#watch">Watch</a><a href="#featured">Featured</a><a href="#articles">Articles</a><a href="#categories">Categories</a><a href="#token">enV Token</a><a href="#channels">Channels</a><a href="https://envtools.store/tools" target="_blank" rel="noopener">Tools</a></nav>
 </div>
 <nav class="mobile-nav" aria-label="Blog sections"><a href="#watch">Watch</a><a href="#featured">Featured</a><a href="#articles">Articles</a><a href="#categories">Categories</a><a href="#token">enV Token</a><a href="#channels">Channels</a><a href="https://envtools.store/tools" target="_blank" rel="noopener">Tools</a></nav>
 </div></header>
 
-<main id="homeView"><div class="wrap">
+<main id="homeView" tabindex="-1"><div class="wrap">
 <div class="hero">
 <div class="hero-art" aria-hidden="true"><svg viewBox="0 0 1200 640" preserveAspectRatio="xMidYMid slice" focusable="false">
 <defs>
@@ -129,10 +537,10 @@
 <div class="hero-copy">
 <p class="eyebrow">enV Blog &amp; Guides</p>
 <h1>Every tool you need. <span class="accent">One workspace.</span> Zero detours.</h1>
-<p class="lede">Practical guides for developers, designers, businesses, creators, and everyday tasks — each one tied to real tools and workspaces you can open in enV, with many running right on your device.</p>
+<p class="lede">Practical guides to free online tools for developers, designers, businesses, creators, and everyday tasks — developer tools, design tools, JSON tools, a file converter, calculators, and the Scene Studio animation maker, each tied to real workspaces you can open in enV, with many running right on your device.</p>
 <form class="searchbar" id="searchForm" role="search">
 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
-<input id="searchInput" type="search" placeholder="Search guides — try “JSON”, “animation”, “privacy”…" aria-label="Search articles" autocomplete="off" />
+<input id="searchInput" name="q" type="search" placeholder="Search guides — try “JSON”, “animation”, “privacy”…" aria-label="Search articles" autocomplete="off" />
 <button type="submit">Search</button>
 </form>
 <div class="quick" aria-label="Popular searches"><span>Popular:</span>
@@ -220,7 +628,7 @@
 <p class="cat-label">Productivity</p>
 <h3>One workspace for the small jobs that interrupt your day</h3>
 <p>Converting a file, checking a calculation, formatting some JSON, trimming a clip — the small jobs are where the day leaks away. Here is how to keep them in one calm place with enV, instead of scattering them across a dozen random websites.</p>
-<div class="meta"><span>Dec 23, 2026</span><span aria-hidden="true">·</span><span>6 min read</span><span aria-hidden="true">·</span><span>Getting started</span></div>
+<div class="meta"><time datetime="2026-12-23">Dec 23, 2026</time><span aria-hidden="true">·</span><span>6 min read</span><span aria-hidden="true">·</span><span>Getting started</span></div>
 <div class="featured-actions"><button class="btn btn-primary" type="button" data-open-article="start-here">Read the guide</button><a class="text-link" href="https://envtools.store/tools" target="_blank" rel="noopener">Open enV tools →</a></div>
 </div>
 <div class="featured-side"><h4>In this guide</h4><ul>
@@ -262,7 +670,7 @@
 </div>
 </div>
 <div class="estimator" aria-labelledby="estimatorHeading">
-<img src="assets/img/env-logo.svg" alt="enV" width="1062" height="456" />
+<img src="assets/img/env-logo.svg" alt="enV logo" width="1062" height="456" loading="lazy" decoding="async" />
 <h3 id="estimatorHeading">Reference estimator</h3>
 <p>See what a token amount represents at the estimation reference rate of 100 tokens = $1.00.</p>
 <div class="amount"><output id="tokenOut" for="tokenRange">500</output><span>tokens</span></div>
@@ -285,18 +693,18 @@
 </section>
 
 <div class="cta-band">
-<img src="assets/img/env-logo.svg" alt="enV" width="1062" height="456" />
+<img src="assets/img/env-logo.svg" alt="enV logo" width="1062" height="456" loading="lazy" decoding="async" />
 <h2>All the tools and workspaces in one place</h2>
 <p>Development, design, audio, video, files, data, and everyday work — with many tools processing directly on your device. Start with a guide, finish in enV.</p>
 <div class="row"><a class="btn btn-primary" href="https://envtools.store/tools" target="_blank" rel="noopener">Explore enV tools</a><a class="btn btn-secondary" href="https://envtools.store/about" target="_blank" rel="noopener">About enV</a><a class="btn btn-secondary" href="https://envtools.store/blog" target="_blank" rel="noopener">Blogs &amp; Guides</a></div>
 </div>
 </div></main>
 
-<main id="reader" aria-labelledby="readerTitle"><div class="reader-wrap">
+<section id="reader" aria-labelledby="readerTitle"><div class="reader-wrap">
 <button class="back-btn" type="button" id="backBtn">← All articles</button>
 <div class="reader-head">
 <p class="cat-label" id="readerCategory"></p>
-<h1 id="readerTitle" tabindex="-1"></h1>
+<h2 id="readerTitle" tabindex="-1"></h2>
 <p class="standfirst" id="readerStandfirst"></p>
 <div class="meta"><span id="readerDate"></span><span aria-hidden="true">·</span><span id="readerRead"></span><span aria-hidden="true">·</span><span>enV Blog</span></div>
 </div>
@@ -304,12 +712,12 @@
 <div class="reader-cta"><div><h3 id="readerCtaTitle">Try it in enV</h3><p id="readerCtaText"></p></div>
 <a class="btn" id="readerCtaLink" href="https://envtools.store/tools" target="_blank" rel="noopener">Open enV tools</a></div>
 <section class="related" aria-labelledby="relatedHeading"><h2 id="relatedHeading">Keep reading</h2><div class="grid" id="relatedGrid"></div></section>
-</div></main>
+</div></section>
 
 <footer class="site"><div class="wrap">
 <div class="footer-in">
 <div>
-<a class="logo" href="https://envtools.store/" target="_blank" rel="noopener" aria-label="enV home"><img src="assets/img/env-logo.svg" alt="enV" width="1062" height="456" /></a>
+<a class="logo" href="https://envtools.store/" target="_blank" rel="noopener" aria-label="enV home"><img src="assets/img/env-logo.svg" alt="enV logo" width="1062" height="456" loading="lazy" decoding="async" /></a>
 <p class="tagline">All the tools and workspaces in one place. Guides for technical, creative, business, and everyday work.</p>
 <p class="platforms">Web · Android · iOS</p>
 <p class="footer-social"><a href="https://www.youtube.com/@env_animation" target="_blank" rel="noopener">YouTube @env_animation</a><a href="https://www.youtube.com/@envfilm" target="_blank" rel="noopener">YouTube @envfilm</a><a href="https://www.instagram.com/env_animation/" target="_blank" rel="noopener">Instagram @env_animation</a><a href="https://www.instagram.com/env.film/" target="_blank" rel="noopener">Instagram @env.film</a><a href="https://x.com/env_animation" target="_blank" rel="noopener">X @env_animation</a><a href="https://x.com/envfilm" target="_blank" rel="noopener">X @envfilm</a><a href="#channels">All channels →</a></p>
@@ -331,7 +739,7 @@
 <div class="footer-bottom"><span>© 2026 chAs Technologies LLC · enV</span><span>Every tool you need. One workspace. Zero detours.</span></div>
 </div></footer>
 
-<script src="assets/js/data.js"></script>
-<script src="assets/js/main.js"></script>
+<script src="assets/js/data.js" defer></script>
+<script src="assets/js/main.js" defer></script>
 </body>
 </html>

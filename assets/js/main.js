@@ -42,9 +42,10 @@ document.getElementById("readerCtaText").textContent=a.ctaText;
 var link=document.getElementById("readerCtaLink");link.textContent=a.ctaLabel;link.href=a.ctaHref;
 var related=ARTICLES.filter(function(x){return x.id!==a.id&&x.category===a.category;}).concat(ARTICLES.filter(function(x){return x.id!==a.id&&x.category!==a.category;})).slice(0,3);
 document.getElementById("relatedGrid").innerHTML=related.map(cardHTML).join("");
-homeView.style.display="none";reader.classList.add("open");window.scrollTo(0,0);
+document.title=a.title+" | enV Blog";homeView.style.display="none";reader.classList.add("open");window.scrollTo(0,0);
 document.getElementById("readerTitle").focus({preventScroll:true});updateProgress();}
-function closeArticle(){reader.classList.remove("open");homeView.style.display="";homeView.classList.remove("view-in");void homeView.offsetWidth;homeView.classList.add("view-in");progress.style.width="0";window.scrollTo(0,lastScroll);}
+var HOME_TITLE=document.title;
+function closeArticle(){document.title=HOME_TITLE;reader.classList.remove("open");homeView.style.display="";homeView.classList.remove("view-in");void homeView.offsetWidth;homeView.classList.add("view-in");progress.style.width="0";window.scrollTo(0,lastScroll);}
 document.addEventListener("click",function(e){var o=e.target.closest("[data-open-article]");if(o)openArticle(o.getAttribute("data-open-article"));});
 document.getElementById("backBtn").addEventListener("click",closeArticle);
 document.getElementById("logoHome").addEventListener("click",function(e){e.preventDefault();if(reader.classList.contains("open"))closeArticle();window.scrollTo({top:0,behavior:"smooth"});});
@@ -63,6 +64,8 @@ document.querySelectorAll(".style-tab").forEach(function(tab){tab.addEventListen
 document.querySelectorAll(".style-tab").forEach(function(t){var active=t===tab;t.classList.toggle("is-active",active);t.setAttribute("aria-pressed",active?"true":"false");});
 showcase.classList.add("is-switching");clearTimeout(switchTimer);
 switchTimer=setTimeout(function(){showcase.setAttribute("data-style",key);document.getElementById("showcaseStyleName").textContent=data[0];document.getElementById("showcaseTitle").textContent=data[1];document.getElementById("showcaseSub").textContent=data[2];showcase.classList.remove("is-switching");},180);});});
+/* Deep-link search: /?q=JSON (the SearchAction target in the JSON-LD) */
+(function(){try{var q=new URLSearchParams(window.location.search).get("q");if(q){searchInput.value=q;state.query=q;}}catch(e){}})();
 render();
 /* Scroll reveal — only hides elements when JS + IntersectionObserver are available,
    so content is never stuck invisible. */
