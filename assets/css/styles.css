@@ -3,7 +3,7 @@
    All site styles live here. index.html links this file with:
      <link rel="stylesheet" href="assets/css/styles.css" />
    Image URLs in this file are relative to assets/css/, so the logo
-   is ../img/env-logo.png. Keep paths relative so the site works at
+   is ../img/env-logo.svg. Keep paths relative so the site works at
    both the GitHub Pages project URL and blog.envtools.store. */
 
 :root{--bg:#F7F6F3;--surface:#FFFFFF;--pale:#EFEEE7;--ink:#2F3A44;--ink-strong:#1C2831;--slate:#405260;--muted:#66727C;--teal:#087F70;--teal-dark:#06685C;--border:#E5E3DC;--border-soft:#ECEAE3;--radius:16px;--max:1120px}
@@ -366,7 +366,7 @@ section.block::before{content:"";position:absolute;left:-7%;right:-7%;top:2%;hei
 /* Featured guide */
 .featured{overflow:visible;border-radius:24px}
 .featured-main{position:relative;overflow:hidden;border-radius:24px 0 0 24px}
-.featured-main::after{content:"";position:absolute;right:20px;bottom:16px;width:236px;height:102px;pointer-events:none;background:url(../img/env-logo.png) center/contain no-repeat;opacity:.10}
+.featured-main::after{content:"";position:absolute;right:20px;bottom:16px;width:236px;height:102px;pointer-events:none;background:url(../img/env-logo.svg) center/contain no-repeat;opacity:.10}
 .featured-main>*{position:relative;z-index:1}
 .featured-side{border-radius:0 24px 24px 0;background:radial-gradient(96% 80% at 100% 0%,rgba(5,176,124,.20),transparent 62%),linear-gradient(160deg,#F1F0E9,#E4F2EC 135%);box-shadow:inset 1px 0 0 rgba(255,255,255,.7),inset 0 -30px 44px -34px rgba(8,127,112,.42)}
 /* Article + category cards: faint feature artwork in the corner */
