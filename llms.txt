@@ -1,0 +1,12 @@
+# enV Blog
+> Tutorials, guides and Scene Studio showcases for enV (envtools.store) — all the tools and workspaces in one place: development, design, audio, video, files, data and everyday tools, many running on-device. Web, Android, iOS.
+
+## Main
+- [enV](https://envtools.store): marketplace of workspaces and online tools
+- [Tools](https://envtools.store/tools)
+- [Scene Studio](https://envtools.store/tools/video/scene-studio): animated scenes in 1D/2D/2.5D/3D, explanatory, anime, cartoon
+
+## Channels
+- YouTube: https://www.youtube.com/@env_animation , https://www.youtube.com/@envfilm
+- Instagram: https://www.instagram.com/env_animation/ , https://www.instagram.com/env.film/
+- X: https://x.com/env_animation , https://x.com/envfilm
