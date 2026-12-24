@@ -3,9 +3,8 @@
    Everything editorial lives here, separate from behaviour:
      CATEGORIES        the ten tool categories
      ARTICLES          the 12 guides (search / filter / reader)
-     YOUTUBE_TUTORIALS paste each tool's YouTube video ID here and
-                       that tutorial card becomes a live embed
-     TUTORIALS         the six tool-tutorial cards
+     YOUTUBE_TUTORIALS live YouTube video IDs for the watch cards
+     TUTORIALS         the live watch cards (enV + enV Film)
      SHOWCASE_STYLES   Scene Studio style tabs in the hero
    Loaded before assets/js/main.js (classic scripts, no modules),
    so these vars are available to main.js. */
@@ -218,16 +217,11 @@ var ARTICLES = [
   }
 ];
 
-/* YOUTUBE TUTORIALS — paste each tool's YouTube video ID here (the part after watch?v= or youtu.be/).
-   The moment an ID is added, that card becomes a live YouTube embed automatically. */
-var YOUTUBE_TUTORIALS={"scene-studio":"","json-studio":"","calculators":"","files-data":"","audio":"","ai-tools":""};
+/* YOUTUBE TUTORIALS — live videos on the enV / enV Film channels. */
+var YOUTUBE_TUTORIALS={"scene-studio":"2Orey5gw9gk","env-film":"XCpInNIBzDA"};
 var TUTORIALS=[
-{slug:"scene-studio",tool:"Scene Studio",category:"Video & Animation",title:"Make an animated scene from a prompt",blurb:"Explanatory, anime, 2D, 2.5D, 3D, or cartoon — watch an idea become a finished animated scene.",href:"https://envtools.store/tools/video/scene-studio",icon:'<rect x="3" y="5" width="18" height="14" rx="3"/><path d="m10 9 5 3-5 3V9Z"/>'},
-{slug:"json-studio",tool:"JSON Studio",category:"Developer",title:"Format, validate & query JSON in seconds",blurb:"Paste a messy payload, spot the broken comma, and pull out exactly the path you need.",href:"https://envtools.store/tools",icon:'<path d="m8 8-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14"/>'},
-{slug:"calculators",tool:"Calculators",category:"Finance & Calculators",title:"Trust the answer: units & checks first",blurb:"The three checks that catch wrong calculator answers before they cost you anything.",href:"https://envtools.store/tools",icon:'<rect x="5" y="3" width="14" height="18" rx="3"/><path d="M8.5 7.5h7M8.5 12h.01M12 12h.01M15.5 12h.01M8.5 15.5h.01M12 15.5h.01M15.5 15.5h.01"/>'},
-{slug:"files-data",tool:"Files & Data",category:"Files & Data",title:"Zip, encode & convert — right in your browser",blurb:"Handle files without uploading them to a stranger's server. Here's how it works.",href:"https://envtools.store/tools",icon:'<path d="M4 7a2 2 0 0 1 2-2h4l2 2h6a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V7Z"/>'},
-{slug:"audio",tool:"Audio Tools",category:"Audio",title:"Clean up audio before you publish",blurb:"Levels, trims, and the phone-speaker test — sound people actually finish listening to.",href:"https://envtools.store/tools",icon:'<path d="M4 10v4M8 7v10M12 4v16M16 7v10M20 10v4"/>'},
-{slug:"ai-tools",tool:"AI Tools",category:"AI Tools",title:"AI micro-tools, checked like a pro",blurb:"Small focused tools for repeatable jobs — and how to verify everything they produce.",href:"https://envtools.store/tools",icon:'<path d="M12 3l1.8 4.6L18 9l-4.2 1.4L12 15l-1.8-4.6L6 9l4.2-1.4L12 3Z"/>'}
+{slug:"scene-studio",tool:"Scene Studio",category:"enV · Tutorial",title:"Make a Christmas animation in 60 seconds",blurb:"Watch a Christmas scene come together in Scene Studio — then open the tool and build your own.",href:"https://envtools.store/tools/video/scene-studio",icon:'<rect x="3" y="5" width="18" height="14" rx="3"/><path d="m10 9 5 3-5 3V9Z"/>'},
+{slug:"env-film",tool:"enV Film",category:"enV Film · Animation",title:"Santa has to move faster than light",blurb:"An animated Christmas story from enV Film, made with Scene Studio. One everyday question, one surprising answer.",href:"https://www.youtube.com/@envfilm",icon:'<rect x="3" y="5" width="18" height="14" rx="3"/><path d="m10 9 5 3-5 3V9Z"/>'}
 ];
 
 var SHOWCASE_STYLES={

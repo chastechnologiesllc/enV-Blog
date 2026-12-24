@@ -395,14 +395,8 @@ section.block::before{content:"";position:absolute;left:-7%;right:-7%;top:2%;hei
 .social-link svg{color:var(--teal)}
 .social-link::after{background:radial-gradient(100% 80% at 100% 0%,rgba(5,176,124,.16),transparent 60%),linear-gradient(165deg,#FFFFFF,#EFF7F2 140%)}
 .footer-social{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:16px;font-weight:600;font-size:.92rem}
-/* Eight channel cards: six verified accounts + TikTok/Facebook launching */
+/* Channel cards: verified enV / enV Film accounts */
 .social-row{grid-template-columns:repeat(4,1fr)}
-.social-link.is-launching{cursor:default}
-.social-link.is-launching:hover{transform:none}
-.social-link.is-launching svg{color:var(--muted)}
-.social-link.is-launching:hover svg{transform:none;color:var(--muted)}
-.social-link.is-launching em{color:var(--muted)}
-.social-link.is-launching:hover em{text-decoration:none}
 @media (max-width:1020px){.social-row{grid-template-columns:repeat(2,1fr)}}
 /* Token + CTA + steps */
 .token-card{overflow:visible;border-radius:26px}
